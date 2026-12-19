@@ -4,7 +4,9 @@
   "description": "晚风号 · 离线专注列车",
   "scripts": {
     "test": "node test.js",
-    "build": "node build.js"
+    "build": "node build.js",
+    "gallery": "node gallery.js",
+    "pretest": "npm run build"
   },
   "repository": {
     "type": "git",
@@ -12,7 +14,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "module",
   "bugs": {
     "url": "https://github.com/Cobalt-absp-chelate/IDontKonw/issues"
@@ -24,6 +26,8 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "playwright-core": "^1.66.1"
-  }
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  },
+  "private": true
 }
