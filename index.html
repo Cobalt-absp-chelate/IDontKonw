@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>晚风号 · 专注列车</title><style>/*style*/</style></head>
+<body>
+<canvas id="view" aria-hidden="true"></canvas><div id="shade"></div>
+<header><div class="logo"><i data-i="train"></i>晚风号</div><div class="actions"><button data-a="stats" id="today"></button><button data-a="settings" aria-label="设置"><i data-i="settings"></i></button><button data-a="full" aria-label="全屏"><i data-i="full"></i></button></div></header>
+<main>
+<nav id="modes"></nav>
+<div id="time" role="timer">25:00</div>
+<button id="target" data-a="tasks"></button>
+<div class="controls"><button data-a="start" id="start"></button><button class="round" aria-label="重新计时" data-a="reset"><i data-i="reset"></i></button></div>
+</main>
+<footer><button id="route" data-a="scene"></button><div id="dock"></div><div id="audio"><button data-a="sound" id="wave" aria-label="打开混音台"></button><button data-a="mute" id="mute" aria-label="播放环境音"></button></div></footer>
+<dialog id="panel"></dialog><div id="toast" role="status"></div>
+<script>/*app*/</script></body></html>
